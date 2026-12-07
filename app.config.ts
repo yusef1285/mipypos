@@ -43,8 +43,8 @@ export default ({ config }: ConfigContext): ExpoConfig => {
       package: process.env.BILT_ANDROID_PACKAGE ?? 'me.bilt.mipypos',
       icon: './assets/logo_mipypos_512.png',
       adaptiveIcon: {
-        foregroundImage: './assets/logo_mipypos_512.png',
-        backgroundColor: '#071A2A',
+        foregroundImage: './assets/logo_mipypos_adaptive.png',
+        backgroundColor: '#064E3B',
       },
     },
     web: {
